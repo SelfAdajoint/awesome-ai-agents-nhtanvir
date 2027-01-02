@@ -1,0 +1,10 @@
+name = "AutoSR"
+url = "https://autosr.app"
+repo = "https://github.com/AutoResearch-Factory/AutoSR"
+kind = "product"
+category = "research"
+blurb = "Finds equations from data using proposer and reviewer agents that search through research states."
+pick_when = "You want to discover equations from experimental data and review the proposed solutions."
+pricing = "free"
+open_source = true
+self_hostable = true
